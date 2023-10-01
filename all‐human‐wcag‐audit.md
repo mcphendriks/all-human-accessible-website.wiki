@@ -88,7 +88,7 @@ Article``
 
 De "main" mis en hierdoor kan de pagina minder goed navigeren met landmark door de 3 koppen, waar ook belangrijk links in worden weergegeven.
 
-# Handmatige test 
+# 2. Handmatige test 
 
 ## Keyboard testen
 Als ik in de menubalk navigeer met de tab functie navigeert die door alle links als ik vervolgens op de “contact” pagina tab, dan kan ik niet door de pagina tab, terwijl in deze pagina wel interacties aanwezig zijn. In de “zoekfunctie” wordt ook geen interactie weergegeven.   Op de homepagina worden onder het kopje “zo helpen we je als zzp’er” geen tab functie weergegeven, terwijl hier wel in link a tag wordt gebruikt. Deze a tag zit wel in een <div> verwerkt.  Als hier readings voor gebruikt worden, zou de tab functie gebruikt kunnen worden. Er is JavaScript gebruikt om een <div> om te zetten in een mooie vervolgkeuzelijst, deze wordt niet automatisch in de tabvolgorde ingevoegd. Om een aangepast besturingselement focusbaar te maken kan er een tabindex="0". Worden ingezet. 

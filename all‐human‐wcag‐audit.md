@@ -1,7 +1,6 @@
-
+# 1. Lighthouse Audit
 <img width="644" alt="Screenshot 2022-10-24 at 11 16 05" src="https://user-images.githubusercontent.com/106346778/197492311-2cd1c31c-5bcf-4a1a-a404-f55b310c8afd.png">
 
-# 1. Lighthouse Audit
 ## Probleem
 
 P1. Buttons do not have an accesible name:
@@ -88,6 +87,45 @@ Article
 Article``
 
 De "main" mis en hierdoor kan de pagina minder goed navigeren met landmark door de 3 koppen, waar ook belangrijk links in worden weergegeven.
+
+# Handmatige test 
+
+## Keyboard testen
+Als ik in de menubalk navigeer met de tab functie navigeert die door alle links als ik vervolgens op de “contact” pagina tab, dan kan ik niet door de pagina tab, terwijl in deze pagina wel interacties aanwezig zijn. In de “zoekfunctie” wordt ook geen interactie weergegeven.   Op de homepagina worden onder het kopje “zo helpen we je als zzp’er” geen tab functie weergegeven, terwijl hier wel in link a tag wordt gebruikt. Deze a tag zit wel in een <div> verwerkt.  Als hier readings voor gebruikt worden, zou de tab functie gebruikt kunnen worden. Er is JavaScript gebruikt om een <div> om te zetten in een mooie vervolgkeuzelijst, deze wordt niet automatisch in de tabvolgorde ingevoegd. Om een aangepast besturingselement focusbaar te maken kan er een tabindex="0". Worden ingezet. 
+  De HTML is niet semantische ingedeeld, er worden veel divs gebruikt. Ook Voor de footer wordt er een div "class=footer" gebruikt, maar hier kan ook een footer HTML element toegepast wordt.  
+
+Zoals je kan zien op de foto stop de tab functie bij “ik heb een vraag”  maar gaat de tab functie niet verder in de footer.  
+
+<img width="500" alt="Screenshot 2022-10-25 at 14 07 13" src="https://user-images.githubusercontent.com/106346778/197792767-324824b5-9b42-449f-8016-4188455d6a3e.png">
+
+Als ik het scherm verklein, dan werkt de tab functie niet als behoren. De tabfunctie werkt niet bij het "hamburger menu" en ook niet bij de "footer" terwijl hier juist de "contact" buttons worden weergegeven. 
+
+<img width="500" alt="Screenshot 2022-10-25 at 16 03 52" src="https://user-images.githubusercontent.com/106346778/197795011-39a73f98-a15d-4a5c-a6cd-8ac4b334cc35.png">
+
+
+## Screen readers 
+
+Eerst heb ik onderzocht of elke afbeelding wel een “alt text” bevat en of dit wel de juiste beschrijving is. Hieronder heb ik een voorbeeld gekopieerd. Hieronder in de code was ontbrak eerst een alt tag, maar deze heb ik nu ingevoegd met de text”homestyle knab image”.  Interactieve elementen zoals links en knoppen geven hun doel aan. 
+
+``<img loading="lazy" alt=“homestyle knap img src="/-/media/knab/public/homepage/persoonlijke-service.jpg?w=552&amp;la=nl&amp;hash=EE536677CFEAB137F5F454B951329B8413AB5144" style="width: 552px;">  ``
+
+## interactive elements
+
+Interactieve elementen zoals links en knoppen geven hun doel aan. 
+
+## headings and landmarks
+
+Ik heb gebruikt gemaakt van Control + option + u om door de headings en landmarks te navigeren. 
+Knab heeft de webpage opgebouw met H1 H2 H3 structuur. Hierdoor wordt het overzichtelijk voor de screen readers. Ze mixen geen H-tag op basis van grote. Het mixen van H-tag kan ervoor zorgen dat de webpage geen geheel meer is. 
+
+Tijdens het tijdens van de landmarks, bleek het main landmark te ontbreken. Tot nu toe is knab opgebouw uit de volgende landmark:
+``Navigeer
+Article
+Article
+Article``
+
+De "main" mis en hierdoor kan de pagina minder goed navigeren met landmark door de 3 koppen, waar ook belangrijk links in worden weergegeven.
+
 
 
 
